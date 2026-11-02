@@ -1,0 +1,42 @@
+{
+    "model_name": "Random Forest",
+    "dataset": "NASA JM1",
+    "feature_names": [
+        "loc",
+        "v(g)",
+        "ev(g)",
+        "iv(g)",
+        "n",
+        "v",
+        "l",
+        "d",
+        "i",
+        "e",
+        "b",
+        "t",
+        "lOCode",
+        "lOComment",
+        "lOBlank",
+        "locCodeAndComment",
+        "uniq_Op",
+        "uniq_Opnd",
+        "total_Op",
+        "total_Opnd",
+        "branchCount"
+    ],
+    "number_of_features": 21,
+    "threshold": 0.5499999999999999,
+    "best_parameters": {
+        "model__min_samples_leaf": 5,
+        "model__n_estimators": 200
+    },
+    "evaluation_metrics": {
+        "Threshold": 0.5499999999999999,
+        "Accuracy": 0.7743566176470589,
+        "Precision": 0.425531914893617,
+        "Recall": 0.4750593824228028,
+        "F1-Score": 0.4489337822671156,
+        "ROC-AUC": 0.7464685222404936,
+        "PR-AUC": 0.4207510410211486
+    }
+}
